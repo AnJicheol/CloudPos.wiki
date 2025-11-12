@@ -204,7 +204,8 @@
 	  "first": true,
 	  "empty": false
 	    }
-    ```
+
+```
 
 
 - 상태코드: `200 OK`
