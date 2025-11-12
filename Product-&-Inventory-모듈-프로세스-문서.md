@@ -159,51 +159,52 @@
 - 응답 바디: 
 
 ```
-    {   
-	    "content": [
-		    {
-		      "id": 1,
-		      "productId": "01JEVZV2Y7KQX6A6C3T4J2D9R5",
-		      "name": "아메리카노",
-		      "price": 3000,
-		      "status": "ACTIVE",
-		      "imageUrl": "https://example.com/images/americano.png"
-		    },
-		    {
-		      "id": 2,
-		      "productId": "01JEVZV2Y7KQX6A6C3T4J2D9R6",
-		      "name": "카페라떼",
-		      "price": 3500,
-		      "status": "ACTIVE",
-		      "imageUrl": "https://example.com/images/cafelatte.png"
-		    }
-	    ],
-	  "pageable": {
-		    "pageNumber": 0,
-		    "pageSize": 10,
-		    "sort": {
-		      "empty": true,
-		      "sorted": false,
-		      "unsorted": true
-	    },
-		    "offset": 0,
-		    "paged": true,
-		    "unpaged": false
-	  },
-	  "totalElements": 2,
-	  "totalPages": 1,
-	  "last": true,
-	  "size": 10,
-	  "number": 0,
-	  "sort": {
-	    "empty": true,
-	    "sorted": false,
-	    "unsorted": true
-	  },
-	  "numberOfElements": 2,
-	  "first": true,
-	  "empty": false
-	    }
+    {
+  "content": [
+    {
+      "id": 1,
+      "productId": "01JEVZV2Y7KQX6A6C3T4J2D9R5",
+      "name": "아메리카노",
+      "price": 3000,
+      "status": "ACTIVE",
+      "imageUrl": "https://example.com/images/americano.png"
+    },
+    {
+      "id": 2,
+      "productId": "01JEVZV2Y7KQX6A6C3T4J2D9R6",
+      "name": "카페라떼",
+      "price": 3500,
+      "status": "ACTIVE",
+      "imageUrl": "https://example.com/images/cafelatte.png"
+    }
+  ],
+  "pageable": {
+    "pageNumber": 0,
+    "pageSize": 10,
+    "sort": {
+      "empty": true,
+      "sorted": false,
+      "unsorted": true
+    },
+    "offset": 0,
+    "paged": true,
+    "unpaged": false
+  },
+  "totalElements": 2,
+  "totalPages": 1,
+  "last": true,
+  "size": 10,
+  "number": 0,
+  "sort": {
+    "empty": true,
+    "sorted": false,
+    "unsorted": true
+  },
+  "numberOfElements": 2,
+  "first": true,
+  "empty": false
+}
+
 
 ```
 
