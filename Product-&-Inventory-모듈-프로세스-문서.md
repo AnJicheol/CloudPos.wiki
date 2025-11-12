@@ -22,15 +22,8 @@
 
 ## 2. 프로세스 흐름
 
-- **상품 관리 흐름**
-    
-    `Client → ProductController → ProductService → ProductRepository → DB(products)`
-    
-- **매장 상품 관리 흐름**
-    
-    `Client → InventoryController → InventoryService → InventoryRepository(fetch join Product) → DB(inventory_products)`
-    
-        <br>
+<img width="953" height="213" alt="image" src="https://github.com/user-attachments/assets/8699cd2c-4868-421f-a2e7-d8d405b6ec4d" />
+
 
 ---
 
