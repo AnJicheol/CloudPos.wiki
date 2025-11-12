@@ -99,7 +99,8 @@
 - **응답 바디**
 ```
 { 
-	"state": "IN_PROGRESS" }`
+	"state": "IN_PROGRESS" 
+}
 ```    
 - **상태코드**  
     `200 OK`
@@ -126,7 +127,19 @@
 		"price": 4500,       
 		"imageUrl": "https://.../americano.png"     
 		},     
-		"quantity": 2   },   {     "product": {       "productId": "P-20002",       "name": "카페라떼",       "price": 5000,       "imageUrl": "https://.../latte.png"     },     "quantity": 1   } ]`
+		"quantity": 2   
+	},   
+	{     
+	"product": 
+	{       
+		"productId": "P-20002",       
+		"name": "카페라떼",       
+		"price": 5000,       
+		"imageUrl": "https://.../latte.png"     
+		},     
+		"quantity": 1   
+	} 
+]
 ```
     
 - **상태코드**: `200 OK`
