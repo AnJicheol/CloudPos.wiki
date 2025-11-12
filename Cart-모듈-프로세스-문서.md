@@ -40,7 +40,7 @@
     - `POST /api/carts/{cartId}/checkout` → 결제 시작
     - `POST /api/carts/{cartId}/checkout/success` → 결제 성공
     - `POST /api/carts/{cartId}/checkout/cancel` → 결제 취소
-    - `METHOD /path`
+
 ### 1) 장바구니 생성
 
 - **METHOD /path** : `POST /api/carts`
