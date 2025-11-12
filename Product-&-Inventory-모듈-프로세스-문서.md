@@ -76,8 +76,16 @@
 - 엔드포인트: `GET /api/inventories/{inventoryId}/products`
     
 - 응답 바디:
-    
-    `[   {     "productId": "01JEVZV2Y7KQX6A6C3T4J2D9R5",     "name": "아메리카노",     "price": 3000,     "status": "ACTIVE",     "imageUrl": "https://.../americano.png"   } ]`
+        ```
+       {     
+	       "productId": "01JEVZV2Y7KQX6A6C3T4J2D9R5",     
+	       "name": "아메리카노",     
+	       "price": 3000,     
+	       "status": "ACTIVE",     
+	       "imageUrl": "https://.../americano.png"   
+       } 
+       
+    ``` 
     
 - 상태코드: `200 OK`
     
@@ -107,7 +115,16 @@
     
 - 응답 바디:
     
-    `{   "id": 1,   "productId": "01JEVZV2Y7KQX6A6C3T4J2D9R5",   "name": "아메리카노",   "price": 3000,   "status": "ACTIVE",   "imageUrl": "https://.../americano.png" }`
+    ```
+    {   
+	    "id": 1,   
+	    "productId": "01JEVZV2Y7KQX6A6C3T4J2D9R5",   
+	    "name": "아메리카노",   
+	    "price": 3000,   
+	    "status": "ACTIVE",   
+	    "imageUrl": "https://.../americano.png" 
+    }
+    ```
     
 - 상태코드: `201 Created`
     
