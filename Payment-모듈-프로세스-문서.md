@@ -19,7 +19,7 @@
 <br>
 
 ## 2. 프로세스 흐름
-※ 위키에서는 아래 흐름을 기준으로 draw.io로 다이어그램 하나씩 그려서 첨부
+<img width="1788" height="532" alt="image" src="https://github.com/user-attachments/assets/601dd27b-33d5-4153-89e6-1cd162fd7083" />
 
 1) 결제 생성(내부 Payment 생성)
 - `POST /payments`
